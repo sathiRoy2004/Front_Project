@@ -1,0 +1,24 @@
+{
+  "blogs": [
+    {
+      "id": "1",
+      "title": "My First Blog",
+      "author": "Admin",
+      "content": "Welcome to my first blog application! This is my first post."
+    },
+    {
+      "id": "2",
+      "title": "Learning React",
+      "author": "Sathi",
+      "content": "React is a JavaScript library used to build interactive user interfaces."
+    },
+    {
+      "title": "Diary",
+      "author": "SNIGDHA ROY",
+      "content": "Girls, listen carefully.\n\nLife does not always go according to your calculations. The future is unpredictable. The people you trust may change, relationships may change, circumstances may change, and sometimes even your biggest plans may fail.\n\nBut one thing you should never give up on is your career, your dreams, and your identity.\n\nDon't spend your entire youth waiting for someone to make your life beautiful. Don't sacrifice your ambitions just to fit into somebody else's expectations.\n\nBuild yourself first.\n\nStudy hard, learn new skills, make mistakes, face failures, and try again. There will be days when you feel exhausted, when people underestimate you, and when you question your abilities. But never let those moments convince you that you are not capable.",
+      "imageUrl": "https://t3.ftcdn.net/jpg/11/40/80/88/360_F_1140808849_LH1FOcQhoI1sAX8JhLP7w6qBo7PhynhC.jpg",
+      "videoUrl": "",
+      "id": "2C1o2hT"
+    }
+  ]
+}
